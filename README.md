@@ -8,8 +8,8 @@ This repository holds the downloads only.
 
 1. Download the `.exe` from the [latest release](https://github.com/Spanky-McSpank/eve_intel_map_releases/releases/latest).
    Download the .exe under Assets. Ignore 'Source code', which has no program in it.
-2. Run it. When asked, enter your intel channel name and your EVE chat log folder.
-   The default log folder is `%USERPROFILE%\Documents\EVE\logs\Chatlogs`.
+2. Run it. When asked, enter your intel channel name. Leave the chat log folder blank unless you moved EVE's logs:
+   the app finds `Documents\EVE\logs\Chatlogs` by itself, also when Documents is in OneDrive.
    More channels can be added later in the app's Settings.
 3. On first launch, the setup wizard asks for a license key, signs you in with EVE SSO, and downloads the EVE static data (SDE, about 600 MB).
 
@@ -27,12 +27,12 @@ To check that your download is intact, compare its SHA-256 with the table below.
 In PowerShell:
 
 ```powershell
-Get-FileHash .\EVEIntelMap_Setup_v1.1.1_e53fffc.exe -Algorithm SHA256
+Get-FileHash .\EVEIntelMap_Setup_v1.1.2_0ee1bcf.exe -Algorithm SHA256
 ```
 
 | Release | File | SHA-256 |
 |---|---|---|
-| v1.1.1 | `EVEIntelMap_Setup_v1.1.1_e53fffc.exe` | `9fe544e19a5e01ae054ab7d958b67a091e791e5896de1324cd114d726a64a5d4` |
+| v1.1.2 | `EVEIntelMap_Setup_v1.1.2_0ee1bcf.exe` | `db5c3925b3110a70a18a3d01be1807a98cf8a4671e2e0eb299032ca7379ae896` |
 
 Already installed? Run the new installer over your current version: your sign-in, license and settings are kept.
 
