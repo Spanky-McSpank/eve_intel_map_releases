@@ -27,12 +27,12 @@ To check that your download is intact, compare its SHA-256 with the table below.
 In PowerShell:
 
 ```powershell
-Get-FileHash .\EVEIntelMap_Setup_v1.1.2_0ee1bcf.exe -Algorithm SHA256
+Get-FileHash .\EVEIntelMap_Setup_v1.1.3_b12046a.exe -Algorithm SHA256
 ```
 
 | Release | File | SHA-256 |
 |---|---|---|
-| v1.1.2 | `EVEIntelMap_Setup_v1.1.2_0ee1bcf.exe` | `db5c3925b3110a70a18a3d01be1807a98cf8a4671e2e0eb299032ca7379ae896` |
+| v1.1.3 | `EVEIntelMap_Setup_v1.1.3_b12046a.exe` | `2aceee8a5119b8b3027a22444885ec61d201451dc2724411f377df752a5c220b` |
 
 Already installed? Run the new installer over your current version: your sign-in, license and settings are kept.
 
