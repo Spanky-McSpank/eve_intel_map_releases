@@ -16,7 +16,7 @@ This repository holds the downloads only.
 Some security software scans a new program the first time it runs and can block its internet access for a few minutes.
 If activation says it can't reach the license server, wait a few minutes and try again.
 
-Windows 10 or 11, 64-bit.
+Windows 10 (version 1809 or later) or Windows 11, 64-bit.
 
 ## Windows SmartScreen
 
@@ -27,14 +27,15 @@ To check that your download is intact, compare its SHA-256 with the table below.
 In PowerShell:
 
 ```powershell
-Get-FileHash .\EVEIntelMap_Setup_v1.1.4_0fe1b68.exe -Algorithm SHA256
+Get-FileHash .\EVEIntelMap_Setup_v1.2.1_1a8d0e4.exe -Algorithm SHA256
 ```
 
 | Release | File | SHA-256 |
 |---|---|---|
-| v1.1.4 | `EVEIntelMap_Setup_v1.1.4_0fe1b68.exe` | `75463988f7ca5029e1747610ecd68e0e7a04317d0dfaac646ed588fe21142922` |
+| v1.2.1 | `EVEIntelMap_Setup_v1.2.1_1a8d0e4.exe` | `0c4f42307d421cb003945cee67304ba7207434d943090bee8d91ca34659e30a1` |
 
-Already installed? Run the new installer over your current version: your sign-in, license and settings are kept.
+Already installed? **Don't uninstall it.** Run the new installer over your current version: your sign-in, license and settings are kept.
+If you did uninstall, enter the same license key again: it still works on the same PC.
 
 ## Early access: get a license
 
